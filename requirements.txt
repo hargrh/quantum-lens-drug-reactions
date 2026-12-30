@@ -1,0 +1,12 @@
+qiskit
+qiskit-nature
+qiskit-nature-pyscf
+qiskit-algorithms
+qiskit-aer
+pyscf
+numpy
+scipy
+matplotlib
+plotly
+rdkit
+streamlit
